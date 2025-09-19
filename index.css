@@ -1,0 +1,257 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fae2ea;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+h2 {
+  margin-top: 50px;
+  font-size: 50px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+p.subtitle {
+  margin-bottom: 5px;
+  font-size: 25px;
+  color: #333;
+}
+
+.title-box {
+  margin: 15px;
+  justify-content: center; /* จัดกลาง */
+  align-items: center;     /* จัดให้อยู่เส้นเดียวกัน */
+  gap: 10px;               /* ระยะห่าง 10px */
+}
+
+.title-box h2 {
+  font-size: 50px;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 0; /* ตัด margin เดิมออก */
+}
+
+.title-box .subtitle {
+  font-size: 25px;
+  color: #333;
+  margin: 0; /* ตัด margin เดิมออก */
+}
+
+.menu-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 5px 7px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.item:hover {
+  transform: translateY(-5px);
+}
+
+/* กล่องรูป */
+.img-box {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 10px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s;
+}
+
+.img-box:hover img {
+  transform: scale(1.1);
+}
+
+.item h3 {
+  font-size: 16px;
+  margin: 8px 0 4px;
+  color: #333;
+}
+
+.item p {
+  font-size: 14px;
+  margin: 0 0 10px;
+  color: #666;
+}
+
+/* ปุ่มสั่งซื้อ */
+.item button,
+.item input[type="submit"] {
+  background: #ff6fa5;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.item button:hover,
+.item input[type="submit"]:hover {
+  background: #e85c92;
+}
+
+/* หน้าnavbar */
+
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;  /* สูงเต็มจอ */
+    background-image: url("m1/Screenshot\ 2025-09-19\ 001613.png"); /* ✅ ใส่ path รูป */
+    background-size: cover;      /* ครอบเต็มจอ */
+    background-repeat: no-repeat; /* ไม่ให้รูปซ้ำ */
+    background-position: center;  /* จัดกึ่งกลาง */
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #4db5ff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    z-index: 1000;
+}
+
+.navbar .logo {
+    font-weight: bold;
+    color: #fff;
+    font-size: 30px;
+}
+
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navbar .nav-links li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.navbar .nav-links li a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: flex-start; /* ✅ ชิดซ้าย */
+    align-items: center;
+    padding: 150px 50px 50px 50px;
+}
+
+.text-content {
+    max-width: 600px;
+    text-align: left; /* ✅ เผื่อข้อความอยู่ซ้ายด้วย */
+}
+
+.text-content h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.text-content h1 .blue {
+    color: #4d90ff;
+}
+
+.text-content h1 .white {
+    color: #fff;
+}
+
+.text-content p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.btn-primary {
+    text-decoration: none;
+    padding: 12px 30px;
+    background-color: #4db5ff;
+    color: #fff;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    opacity: 0.8;
+}
+
+.btn-secondary {
+    text-decoration: none;
+    padding: 12px 30px;
+    border: 2px solid #fff;
+    color: #fff;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: #fff;
+    color: #000000;
+}
+
+/* Image Content */
+.hero {
+    display: flex;
+    justify-content: space-between; /* ✅ ดัน text ซ้าย + รูปขวา */
+    align-items: center;
+    padding: 150px 50px 50px 50px;
+}
+
+.image-content {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end; /* ✅ ดันรูปไปขวาสุด */
+}
+
+.image-content img {
+    max-width: 500px;
+    border-radius: 10px;
+}
